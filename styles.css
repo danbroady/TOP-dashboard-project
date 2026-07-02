@@ -1,0 +1,198 @@
+/* DEFAULT */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+    box-sizing: border-box;
+}
+
+/* MAIN STYLING */
+* {
+    /* outline: solid 2px red; */
+}
+
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    min-height: 100vh;
+    font-size: 18px;
+    color: #383838;
+
+    display: grid;
+    grid-template: max-content max-content / max-content minmax(600px,1fr);
+    gap: 20px;
+    padding-right: 20px;
+}
+
+/* SIDE NAV BAR STYLING */
+.side-nav {
+    grid-area: 1 / 1 / 4 / 2;
+    padding: 30px;
+    display: grid;
+    grid-template: max-content / max-content;
+    grid-auto-rows: max-content;
+    gap: 20px;
+    row-gap: 30px;
+    background-color: #243b45;
+    color: #afafaf;
+}
+
+/* TOP NAV BAR STYLING */
+.top-nav {
+    grid-area: 1 / 2 / 2 / 3;
+    padding: 20px;
+    margin-top: 10px;
+    display: grid;
+    grid-template: max-content / 1fr max-content;
+    gap: 20px;
+    overflow: hidden;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px #cccccc;
+}
+.top-links {
+    display: flex;
+    gap: 20px;
+}
+.top-options {
+    display: flex;
+    gap: 20px;
+}
+
+
+/* MAIN CONTENT STYLING */
+main {
+    grid-area: 2 / 2 / span / span;
+    display: grid;
+    grid-template: max-content / 1fr 300px ;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+article {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+    grid-auto-rows: max-content;
+    gap: 20px;
+}
+.card {
+    padding: 25px;
+    display: grid;
+    gap: 15px;
+    box-shadow: 0px 0px 8px #cccccc;
+    background-color: white;
+    border-radius: 8px;
+    border-left: solid 10px #355867;
+}
+.card-img {
+    height: 80px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+.card-controls {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    margin-top: 10px;
+}
+.control-icon {
+    height: 20px;
+    width: 20px;
+}
+
+/* ANNOUNCEMENTS SIDE BAR STYLING */
+
+.news {
+    box-shadow: 0px 0px 8px #cccccc;
+    background-color: white;
+    border-radius: 8px;
+    padding: 25px;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 60px;
+}
+.announce-card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px
+}
+
+.trending {
+
+}
+
+
+
+/* OTHER STYLING */
+h1, h2, h3 {
+    font-weight: 500;
+}
+h1 {
+    font-size: 26px;
+    color: white;
+}
+.title {
+    grid-column: 1 / -1;
+    font-size: 22px;
+    margin: 30px 30px 10px 30px;
+}
+li {
+    list-style-type: none;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.see-more {
+    font-weight: 450;
+    text-decoration: underline;
+}
+
+.h-divider {
+    height: 1px;
+    width: 100%;
+    background-color: rgb(123, 123, 123);
+}
+.v-divider {
+    height: 100%;
+    width: 1px;
+    background-color: rgb(123, 123, 123);
+}
+input {
+    border: none;
+    border-radius: 8px;
+    outline: solid 1px #e6e6e6;
+    font-family: inherit;
+    background-color: #e6e6e6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
