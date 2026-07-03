@@ -4,23 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Project Dashboard</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">    <link rel="icon" href="./images/icon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">    <link rel="icon" href="./images/icons/icon.svg">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <nav class="side-nav">
-        <h1>Dashboard</h1>
+        <a href="#"><h1>Dashboard</h1></a>
         <div class="h-divider"></div>
-        <a>Home</a>
-        <a>Profile</a>
-        <a>Messages</a>
-        <a>History</a>
-        <a>Tasks</a>
-        <a>Community</a>
+        <a href="#"><img class="side-img" src="./images/icons/home.svg" height="25px">Home</a>
+        <a href="#"><img class="side-img" src="./images/icons/profile.svg" height="25px">Profile</a>
+        <a href="#"><img class="side-img" src="./images/icons/message.svg" height="25px">Messages</a>
+        <a href="#"><img class="side-img" src="./images/icons/history.svg" height="25px">History</a>
+        <a href="#"><img class="side-img" src="./images/icons/tasks.svg" height="25px">Tasks</a>
+        <a href="#"><img class="side-img" src="./images/icons/community.svg" height="25px">Community</a>
         <div class="h-divider"></div>
-        <a>Settings</a>
-        <a>Support</a>
-        <a>Privacy</a>
+        <a href="#"><img class="side-img" src="./images/icons/settings.svg" height="25px">Settings</a>
+        <a href="#"><img class="side-img" src="./images/icons/support.svg" height="25px">Support</a>
+        <a href="#"><img class="side-img" src="./images/icons/privacy.svg" height="25px">Privacy</a>
     </nav>
     
     <header class="top-nav">
@@ -30,13 +30,14 @@
             <li><a href="#">Share</a></li>
         </ul>
         <nav class="top-options">
+            <a href="#"><img src="./images/icons/search.svg" height="23px"></a>
             <input type="text" id="search" placeholder=""/>
             <div class="v-divider"></div>
-            <img id="top-alert">
+            <a href="#"><img id="top-alert" src="./images/icons/alert.svg" height="23px"></a>
             <div class="v-divider"></div>
             <p id="top-name">Dan Broady</p>
             <div class="v-divider"></div>
-            <img id="top-profilepic">
+            <a href="#"><img id="top-profilepic" src="./images/profile-imgs/profile.JPG" height="23px"></a>
 
         </nav>
     </header>
@@ -44,135 +45,125 @@
         <article>
             <h2 class="title">Dan's Projects</h2>
             <div class="card" id="card-1">
-                <img class="card-img">
-                <h3>Project 1</h3>
-                <p class="card-para">Lorem ipsum dolor sit amet</p>
+                <a href="https://danbroady.github.io/TOP-signup-project/" target="_blank"><img class="card-img" src="./images/card-imgs/signup.png"></a>
+                <h3>Sign-up Form</h3>
+                <p class="card-para">TOP forms project - an introduction to forms</p>
                 <div class="card-controls">
-                    <img class="control-icon" id="fav">
-                    <img class="control-icon" id="view">
-                    <img class="control-icon" id="share">
+                    <a href="#"><img class="control-icon" id="fav" src="./images/icons/fav.svg" height="25px"></a>
+                    <a href="https://danbroady.github.io/TOP-signup-project/" target="_blank"><img class="control-icon" id="view" src="./images/icons/view.svg" height="25px"></a>
+                    <a href="#"><img class="control-icon" id="share" src="./images/icons/share.svg" height="25px"></a>
                 </div>
             </div>
             <div class="card" id="card-2">
-                <img class="card-img">
-                <h3>Project 2</h3>
-                <p class="card-para">Lorem ipsum dolor sit amet</p>
+                <a href="https://danbroady.github.io/TOP-calculator-project/" target="_blank" ><img class="card-img" src="./images/card-imgs/calc.png"></a>
+                <h3>Calculator</h3>
+                <p class="card-para">TOP calculator project - a focus on JS objects</p>
                 <div class="card-controls">
-                    <img class="control-icon" id="fav">
-                    <img class="control-icon" id="view">
-                    <img class="control-icon" id="share">
+                    <a href="#"><img class="control-icon" id="fav" src="./images/icons/fav.svg" height="25px"></a>
+                    <a href="https://danbroady.github.io/TOP-calculator-project/" target="_blank"><img class="control-icon" id="view" src="./images/icons/view.svg" height="25px"></a>
+                    <a href="#"><img class="control-icon" id="share" src="./images/icons/share.svg" height="25px"></a>
                 </div>
             </div>
             <div class="card" id="card-3">
-                <img class="card-img">
-                <h3>Project 3</h3>
-                <p class="card-para">Lorem ipsum dolor sit amet</p>
+                <a href="https://danbroady.github.io/TOP-etchSketch-project/" target="_blank"><img class="card-img" src="./images/card-imgs/etch.png"></a>
+                <h3>Etch-A-Sketch</h3>
+                <p class="card-para">TOP etch-a-sketch project - DOM manipulation application</p>
                 <div class="card-controls">
-                    <img class="control-icon" id="fav">
-                    <img class="control-icon" id="view">
-                    <img class="control-icon" id="share">
+                    <a href="#"><img class="control-icon" id="fav" src="./images/icons/fav.svg" height="25px"></a>
+                    <a href="https://danbroady.github.io/TOP-etchSketch-project/" target="_blank"><img class="control-icon" id="view" src="./images/icons/view.svg" height="25px"></a>
+                    <a href="#"><img class="control-icon" id="share" src="./images/icons/share.svg" height="25px"></a>
                 </div>
             </div>
             <div class="card" id="card-4">
-                <img class="card-img">
-                <h3>Project 4</h3>
-                <p class="card-para">Lorem ipsum dolor sit amet</p>
+                <a href="https://danbroady.github.io/TOP-rockpaperscissors-project/" target="_blank"><img class="card-img" src="./images/card-imgs/rps.png"></a>
+                <h3>Rock Paper Scissors</h3>
+                <p class="card-para">TOP rock paper scissors project - a first JS project</p>
                 <div class="card-controls">
-                    <img class="control-icon" id="fav">
-                    <img class="control-icon" id="view">
-                    <img class="control-icon" id="share">
+                    <a href="#"><img class="control-icon" id="fav" src="./images/icons/fav.svg" height="25px"></a>
+                    <a href="https://danbroady.github.io/TOP-rockpaperscissors-project/" target="_blank"><img class="control-icon" id="view" src="./images/icons/view.svg" height="25px"></a>
+                    <a href="#"><img class="control-icon" id="share" src="./images/icons/share.svg" height="25px"></a>
                 </div>
             </div>
             <div class="card" id="card-5">
-                <img class="card-img">
-                <h3>Project 5</h3>
-                <p class="card-para">Lorem ipsum dolor sit amet</p>
+                <a href="https://danbroady.github.io/TOP-landingPage-project/" target="_blank"><img class="card-img" src="./images/card-imgs/landing.png"></a>
+                <h3>Cocker Spaniel Landing Page</h3>
+                <p class="card-para">TOP landing page project - introduction to Flexbox</p>
                 <div class="card-controls">
-                    <img class="control-icon" id="fav">
-                    <img class="control-icon" id="view">
-                    <img class="control-icon" id="share">
+                    <a href="#"><img class="control-icon" id="fav" src="./images/icons/fav.svg" height="25px"></a>
+                    <a href="https://danbroady.github.io/TOP-landingPage-project/" target="_blank"><img class="control-icon" id="view" src="./images/icons/view.svg" height="25px"></a>
+                    <a href="#"><img class="control-icon" id="share" src="./images/icons/share.svg" height="25px"></a>
                 </div>
             </div>
             <div class="card" id="card-6">
-                <img class="card-img">
-                <h3>Project 6</h3>
-                <p class="card-para">Lorem ipsum dolor sit amet</p>
+                <a href="https://danbroady.github.io/TOP-recipes-project/" target="_blank"><img class="card-img" src="./images/card-imgs/recipes.png"></a>
+                <h3>Recipes</h3>
+                <p class="card-para">TOP recipes project - the beginning</p>
                 <div class="card-controls">
-                    <img class="control-icon" id="fav">
-                    <img class="control-icon" id="view">
-                    <img class="control-icon" id="share">
+                    <a href="#"><img class="control-icon" id="fav" src="./images/icons/fav.svg" height="25px"></a>
+                    <a href="https://danbroady.github.io/TOP-recipes-project/" target="_blank"><img class="control-icon" id="view" src="./images/icons/view.svg" height="25px"></a>
+                    <a href="#"><img class="control-icon" id="share" src="./images/icons/share.svg" height="25px"></a>
                 </div>
             </div>
             <div class="card" id="card-7">
                 <img class="card-img">
-                <h3>Project 7</h3>
-                <p class="card-para">Lorem ipsum dolor sit amet</p>
+                <h3>TBC...</h3>
+                <p class="card-para">More to come</p>
                 <div class="card-controls">
-                    <img class="control-icon" id="fav">
-                    <img class="control-icon" id="view">
-                    <img class="control-icon" id="share">
+                    <a href="#"><img class="control-icon" id="fav" src="./images/icons/fav.svg" height="25px"></a>
+                    <a href="#"><img class="control-icon" id="view" src="./images/icons/view.svg" height="25px"></a>
+                    <a href="#"><img class="control-icon" id="share" src="./images/icons/share.svg" height="25px"></a>
                 </div>
             </div>
-            <div class="card" id="card-8">
+           <!-- <div class="card" id="card-8">
                 <img class="card-img">
-                <h3>Project 8</h3>
-                <p class="card-para">Lorem ipsum dolor sit amet</p>
+                <h3>TBC...</h3>
+                <p class="card-para">More to come</p>
                 <div class="card-controls">
-                    <img class="control-icon" id="fav">
-                    <img class="control-icon" id="view">
-                    <img class="control-icon" id="share">
+                    <a href="#"><img class="control-icon" id="fav" src="./images/icons/fav.svg" height="25px"></a>
+                    <a href="#"><img class="control-icon" id="view" src="./images/icons/view.svg" height="25px"></a>
+                    <a href="#"><img class="control-icon" id="share" src="./images/icons/share.svg" height="25px"></a>
                 </div>
-            </div>
-            <div class="card" id="card-9">
-                <img class="card-img">
-                <h3>Project 9</h3>
-                <p class="card-para">Lorem ipsum dolor sit amet</p>
-                <div class="card-controls">
-                    <img class="control-icon" id="fav">
-                    <img class="control-icon" id="view">
-                    <img class="control-icon" id="share">
-                </div>
-            </div>
+            </div> -->
         </article>
         <aside class="aside">
             <h2 class="title">Announcements</h2>
             <aside class="news announcements">
-                <div class="news-card">
-                    <h3>Announcement 1</h3>
-                    <p class="announce-desc">placeholder desc</p>
+                <div class="announce-card">
+                    <h3>New project!</h3>
+                    <p class="announce-desc">You're looking at it</p>
                     <a href="#" class="see-more">Read more →</a>
                 </div>
                 <div class="h-divider"></div>
-                <div class="news-card">
-                    <h3>Announcement 2</h3>
-                    <p class="announce-desc">placeholder desc</p>
+                <div class="announce-card">
+                    <h3>Sign-up form</h3>
+                    <p class="announce-desc">The TOP sign-up form project is complete</p>
                     <a href="#" class="see-more">Read more →</a>
                 </div>
                 <div class="h-divider"></div>
-                <div class="news-card">
-                    <h3>Announcement 3</h3>
-                    <p class="announce-desc">placeholder desc</p>
+                <div class="announce-card">
+                    <h3>Announcement</h3>
+                    <p class="announce-desc">You're reading an announcement, thank you for your attention to this matter.</p>
                     <a href="#" class="see-more">Read more →</a>
                 </div>
             </aside>
             <h2 class="title">Trending</h2>
             <aside class="news trending">
-                <div class="news-card">
-                    <img class="trend-img">
-                    <h3>@person1</h3>
-                    <p>Description <a href="#" class="see-more">See more →</a></p>
+                <div class="trend-card">
+                    <img class="trend-img" src="./images/profile-imgs/insane.WEBP" height="60px">
+                    <h3>@LeShrimpJames</h3>
+                    <p>Incredible projects, truly generational <a href="#" class="see-more"> See more →</a></p>
                 </div>
                 <div class="h-divider"></div>
-                <div class="news-card">
-                    <img class="trend-img">
-                    <h3>@person2</h3>
-                    <p>Description <a href="#" class="see-more">See more →</a></p>
+                <div class="trend-card">
+                    <img class="trend-img" src="./images/profile-imgs/puppy.jpeg" height="60px">
+                    <h3>@Bailey</h3>
+                    <p>Woof <a href="#" class="see-more"></a></p>
                 </div>
                 <div class="h-divider"></div>
-                <div class="news-card">
-                    <img class="trend-img">
-                    <h3>@person3</h3>
-                    <p>Description <a href="#" class="see-more">See more →</a></p>
+                <div class="trend-card">
+                    <img class="trend-img" src="./images/profile-imgs/tangerine.jpg" height="60px">
+                    <h3>@tangAlfred1_</h3>
+                    <p>They turned me into a tangerine, I'm tangerine Alfred <a href="#" class="see-more">See more →</a></p>
                 </div>
             </aside>
         </aside>
